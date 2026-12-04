@@ -1,8 +1,8 @@
 apply plugin: 'com.android.application'
 
 android {
+    namespace 'com.cy.recyclerviewadapter'
     compileSdkVersion var.compileSdkVersion
-//    buildToolsVersion var.buildToolsVersion
     defaultConfig {
         applicationId "com.cy.recyclerviewadapter"
         minSdkVersion var.minSdkVersion

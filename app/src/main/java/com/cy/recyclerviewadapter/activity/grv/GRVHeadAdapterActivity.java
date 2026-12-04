@@ -154,7 +154,7 @@ public class GRVHeadAdapterActivity extends BaseActivity {
         };
 
         VerticalGridRecyclerView verticalGridRecyclerView = findViewById(R.id.grv);
-        headAdapter.stickyHeader(verticalGridRecyclerView, (FrameLayout) findViewById(R.id.layout_sticker),"");
+//        headAdapter.stickyHeader(verticalGridRecyclerView, (FrameLayout) findViewById(R.id.layout_sticker),"");
         verticalGridRecyclerView.setSpanCount(4)
                 .addItemDecoration(new GridItemDecoration(dpAdapt(10)))
                 .setAdapter(headAdapter);

@@ -18,7 +18,7 @@ import com.cy.rvadapterniubility.adapter.SimpleAdapter;
  * Created by cy on 2017/7/2.
  */
 
-public class GridRecyclerView<T extends GridRecyclerView> extends DragSelectRecyclerView<T> {
+public class GridRecyclerView<T extends GridRecyclerView> extends BaseRecyclerView<T> {
     private int spanCount = 2;
     //    private SparseArray<Boolean> sparseArrayFullSpan;
     private GridItemDecoration gridItemDecoration;
